@@ -21,9 +21,9 @@
     "record-decisions": "node --env-file-if-exists=.env.local packages/core/scripts/record-decisions.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@types/node": "^22.19.0",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
